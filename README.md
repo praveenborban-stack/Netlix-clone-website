@@ -1,2 +1,2 @@
-# Netlix-clone-website
+# Netflix-clone-website
 This is netflix clone website
